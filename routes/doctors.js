@@ -3,7 +3,7 @@ import {
   getDoctors,
   createDoctor,
   updateDoctor,
-  deleteDoctor
+  deleteDoctor,
 } from "../controllers/doctorController.js";
 
 const router = express.Router();
